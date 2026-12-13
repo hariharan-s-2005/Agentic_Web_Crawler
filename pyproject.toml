@@ -1,0 +1,41 @@
+[project]
+name = "ai-crawler"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "HariHaranS", email = "hariharan883886@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "selenium>=4.25",
+    "pypdf>=5.0",
+    "playwright>=1.65.3",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "pydantic>=2.14.4",
+    "rich>=15.0.0",
+    "langchain-core>=1.8.5",
+    "langchain-groq>=1.2.1",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.25",
+    "fastapi>=0.165.0",
+    "uvicorn[standard]>=0.55.0",
+    "python-multipart>=0.0.34",
+    "langchain-google-genai>=4.5.4",
+    "langchain-openai>=1.8.5",
+]
+
+[project.scripts]
+ai-crawler = "ai_crawler:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

@@ -1,0 +1,1 @@
+AI crawler package for discovering, downloading, reading, and summarizing PDF resources.

@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+browser_profiles/
+downloaded_files/
+node_modules/
+.DS_Store
+Thumbs.db
